@@ -1,0 +1,339 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #050510;
+    color: white;
+}
+
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* containers */
+.container {
+    max-width: 1140px;
+    margin: 0 auto 130px;
+    padding: 0 20px;
+}
+
+.container--nav {
+    max-width: 100%;
+    margin-left: 70px;
+    margin-right: 70px;
+    padding-bottom: 41px;
+    margin-top: 43px;
+    border-bottom: solid 1px #35394C;
+}
+
+
+
+/*  Navigation  */
+
+nav {
+    display: flex;
+    gap: 32px;
+    font-size: 20px;
+    font-weight: 500;
+}
+
+.nav-link {
+    color: white;
+    text-decoration: none;
+}
+
+.nav-link--home {
+    color: #6C63FF;
+}
+
+.nav-link:hover {
+    transform: scale(1.2);
+    transition: 0.2s;
+    display: inline-block;
+}
+
+/* logos */
+.logo {
+    font-weight: bold;
+    font-size: 34px;
+    font-optical-sizing: auto;
+}
+
+.portfolio {
+    color: grey;
+    font-size: small;
+
+
+}
+
+
+/* button */
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 14px 20px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 15px;
+    gap: 8px;
+    transition: transform 0.2s;
+}
+
+.btn:hover {
+    transform: scale(1.03);
+}
+
+.btn--primary {
+    background: #6C63FF;
+    color: white;
+    border: none;
+}
+
+.btn--secondary {
+    background: transparent;
+    color: white;
+    border: 1px solid #35394C;
+}
+
+.btn--contact {
+    background: transparent;
+    color: white;
+    border: 1px solid #35394C;
+    padding: 12px 18px;
+}
+
+/* hero */
+
+.hero {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    /* twee gelijke kolommen 1 fraction*/
+    gap: 60px;
+    align-items: center;
+}
+
+.hero_label {
+    color: #8b8f9e;
+    font-size: 13px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.hero_title {
+    font-size: 48px;
+    line-height: 1.2;
+    margin: 16px 0;
+}
+
+.hero_title--accent {
+    color: #6C63FF;
+}
+
+.hero_subtitle {
+    color: #8b8f9e;
+    margin-bottom: 32px;
+}
+
+.hero_buttons {
+    display: flex;
+    gap: 16px;
+}
+
+.hero_quote {
+    border-top: 1px solid #35394C;
+    padding-top: 20px;
+    margin-top: 32px;
+    color: #8b8f9e;
+    font-size: 13px;
+    letter-spacing: 0.5px;
+}
+
+.hero_meta {
+    display: flex;
+    gap: 8px;
+    margin-top: 12px;
+    color: #8b8f9e;
+    font-size: 13px;
+}
+
+
+
+/* footer */
+
+.container--footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    padding-top: 20px;
+    border-top: 1px solid #35394C;
+}
+
+.footer_name {
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.footer_tag {
+    color: #8b8f9e;
+    font-size: 13px;
+}
+
+.footer_links {
+    display: flex;
+    gap: 24px;
+}
+
+.footer_link {
+    text-decoration: none;
+    font-size: 20px;
+}
+
+.footer_link:hover {
+    opacity: 0.7;
+}
+
+/* hamburger heet die 3 strepen op mobile menu */
+
+/* Hamburger-knop: standaard verborgen op desktop */
+.hamburger {
+    display: none;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 28px;
+    height: 20px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 0;
+}
+
+.hamburger span {
+    display: block;
+    width: 100%;
+    height: 2px;
+    background: white;
+    border-radius: 2px;
+    transition: 0.3s;
+}
+
+/* responsive */
+/* tablet & mobile */
+@media (max-width: 768px) {
+
+    /* Header/nav container: minder aan de zijkant */
+    .container--nav {
+        margin-left: 20px;
+        margin-right: 20px;
+        padding-bottom: 20px;
+        margin-top: 20px;
+        flex-wrap: wrap;
+        gap: 16px;
+    }
+
+    /* Nav tijdelijk verbergen */
+    nav {
+        display: none;
+        /* standaard dicht */
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background-color: #050510;
+        flex-direction: column;
+        padding: 20px;
+        border-bottom: 1px solid #35394C;
+        gap: 20px;
+        text-align: center;
+    }
+
+    nav.nav--open {
+        display: flex;
+        /* JS zet deze class erbij als je klikt */
+    }
+
+    .hamburger {
+        display: flex;
+        
+    }
+
+    .container--nav {
+        position: relative;
+        /* nodig zodat nav position:absolute hieraan vasthangt */
+    }
+
+    /* Logo iets kleiner */
+    .logo {
+        font-size: 24px;
+    }
+
+    .portfolio {
+        display: block;
+        /* onder logo */
+        margin-top: 4px;
+    }
+
+    /* Container minder marge onderaan + minder padding opzij */
+    .container {
+        margin-bottom: 60px;
+        padding: 0 16px;
+    }
+
+    /* Her van 2 kolommen naar 1 kolom dsu 1fr */
+    .hero {
+        grid-template-columns: 1fr;
+        gap: 32px;
+    }
+
+
+    .hero_visual {
+        min-height: 250px;
+    }
+
+    /* Tekstgroottes verkleinen */
+    .hero_title {
+        font-size: 32px;
+    }
+
+    .hero_subtitle {
+        margin-bottom: 20px;
+    }
+
+    .hero_buttons {
+        flex-wrap: wrap;
+    }
+
+    /* Footer van horizontaal naar verticaal  */
+    .container--footer {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+    }
+}
+
+/*  kleine telefoons */
+@media (max-width: 480px) {
+
+    .hero_title {
+        font-size: 26px;
+    }
+
+    .btn {
+        width: 100%;
+        /* buttons volle breedte onder elkaar */
+    }
+
+    .hero_buttons {
+        flex-direction: column;
+    }
+}
