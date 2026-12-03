@@ -11,24 +11,25 @@
 
 
 <body>
-
+    
     <header class="container--nav">
         <span class="logo">Kaj Zwikker. <span class="portfolio"> My personal portfolio</span></span>
 
         <nav id="nav-menu">
-            <a class="nav-link nav-link--home" href="" title="To the homepage">Home</a>
-            <a class="nav-link" href="" title="About me">About</a>
-            <a class="nav-link" href="" title="My skills">Skills</a>
-            <a class="nav-link" href="" title="My hobbys">Hobbies</a>
+            <a class="nav-link  nav-link--home" href="index.html" title="To the homepage">Home</a>
+            <a class="nav-link" href="about.html" title="About me">About</a>
+            <a class="nav-link" href="skills.html" title="My skills">Skills</a>
+            <a class="nav-link" href="hobbies.html" title="My hobbies">Hobbies</a>
         </nav>
 
+        <!-- aria label leest voor -->
         <button class="hamburger" id="hamburger-btn" aria-label="Toggle menu">
-        <span></span>
-        <span></span>
-        <span></span>
-    </button>
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
 
-        <a href="#contact" class="btn btn--contact">Contact →</a>
+        <a href="contact.html" class="btn btn--contact">Contact →</a>
     </header>
 
 
@@ -39,11 +40,11 @@
                 <!-- hier komt eigen afbeeldinge -->
             </div>
 
+            <!-- werkt door bundel grid -->
             <div class="hero_content">
-                <span class="hero_label">01 / About me</span>
-
+                <span class="hero_label">Introduction</span>
                 <h1 class="hero_title">
-                    Hoi, ik ben<br>
+                    My name is<br>
                     <span class="hero_title--accent">Kaj Zwikker.</span>
                 </h1>
 
@@ -55,42 +56,31 @@
                 </div>
 
                 <div class="hero_quote">
-                    [Your motto or personal trademark]
+                    [mijn quote komt hier]
                 </div>
 
                 <div class="hero__meta">
-                    <span>[Education]</span>
+                    <span>MBO 4 Software Developer</span>
                     <span>/</span>
-                    <span>[Location]</span>
+                    <span>Nijmegen Heyendaal technovium</span>
                 </div>
-
+            </div>
         </section>
     </div>
 
 
     <footer class="container container--footer">
-    <div class="footer_name">Your name.</div>
+        <div class="footer_name">text</div>
 
-    <div class="footer_tag">Designed with care. Built with pleasure.</div>
+        <div class="footer_tag">D.</div>
 
-    <div class="footer__links">
-        <a href="https://github.com/" target="_blank" class="footer_link"><i class="fa-brands fa-github"></i></a>
-        <a href="https://linkedin.com/" target="_blank" class="footer_link"><i class="fa-brands fa-linkedin-in"></i></a>
-    </div>
-</footer>
-
-
-
-
-
-
-
-
-
-
-
-
-
-<script src="js/script.js"></script>
+        <div class="footer_links">
+            <a href="https://github.com/" target="_blank" class="footer_link"><i class="fa-brands fa-github"></i></a>
+            <a href="https://linkedin.com/" target="_blank" class="footer_link"><i
+                    class="fa-brands fa-linkedin-in"></i></a>
+        </div>
+    </footer>
+    <script src="js/script.js"></script>
 </body>
+
 </html>
