@@ -6,6 +6,9 @@
 
 html{
     height: 100%;
+    scroll-snap-type: y mandatory;
+    scroll-behavior: smooth;
+    scroll-padding-top: 125px;
 }
 
 body {
@@ -13,6 +16,13 @@ body {
     background-color: #050510;
     color: white;
     height: 100%;
+}
+
+.page {
+    min-height: calc(100dvh - 125px);
+    padding-top: 30px;
+    scroll-snap-align: start;
+    scroll-snap-stop: always;
 }
 
 
@@ -34,13 +44,15 @@ header {
 }
 
 .container--nav {
+    position: sticky;
+    top: 0;
+    z-index: 1000; 
+    background-color: #050510; 
     max-width: 100%;
-    margin-left: 70px;
-    margin-right: 70px;
-    padding-bottom: 41px;
-    margin-top: 43px;
+    padding: 43px 70px 41px 70px; 
     border-bottom: solid 1px #35394C;
 }
+
 
 
 
@@ -103,19 +115,19 @@ nav {
 }
 
 .btn--primary {
-    background: #6C63FF;
+    background: linear-gradient(#6C63FF,#031679);
     color: white;
     border: none;
 }
 
 .btn--secondary {
-    background: transparent;
+    background: linear-gradient(#050510, #1b1b22);
     color: white;
     border: 1px solid #35394C;
 }
 
 .btn--contact {
-    background: transparent;
+    background: linear-gradient(#6C63FF,#031679);
     color: white;
     border: 1px solid #35394C;
     padding: 12px 18px;
