@@ -316,6 +316,72 @@ i{
     transition: 0.3s;
 }
 
+/* experience page */
+
+.experience_top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 48px;
+}
+
+
+.timeline {
+    display: flex;
+    flex-direction: column;
+}
+
+.timeline_item {
+    display: grid;
+    grid-template-columns: 140px 20px 1fr;
+    gap: 24px;
+    padding-bottom: 32px;
+    margin-bottom: 32px;
+    border-bottom: 1px solid #35394C;
+}
+
+.timeline_item:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+}
+
+.timeline_date {
+    color: #6C63FF;
+    font-size: 13px;
+    letter-spacing: 0.5px;
+}
+
+.timeline_dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: #6C63FF;
+    margin-top: 6px;
+}
+
+.timeline_role {
+    font-size: 20px;
+    margin-bottom: 4px;
+}
+
+.timeline_company {
+    color: #6C63FF;
+    font-size: 14px;
+}
+
+.timeline_desc {
+    color: #8b8f9e;
+    font-size: 14px;
+    margin-top: 10px;
+}
+
+.experience_note {
+    color: #8b8f9e;
+    font-size: 13px;
+    font-style: italic;
+    margin-top: 24px;
+}
+
 /* responsive */
 /* tablet & mobile */
 @media (max-width: 768px) {

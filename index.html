@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>My portfolio</title>
-     <link rel="icon" type="image/png" href="images/icon.png">
+    <link rel="icon" type="image/png" href="images/icon.png">
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
 </head>
@@ -18,8 +18,8 @@
 
         <nav id="nav-menu">
             <a class="nav-link  nav-link--home" href="#homepage" title="To the homepage">Home</a>
+            <a class="nav-link" href="#skills" title="My skills">Skills</a>
             <a class="nav-link" href="about.html" title="About me">About</a>
-            <a class="nav-link" href="skills.html" title="My skills">Skills</a>
             <a class="nav-link" href="hobbies.html" title="My hobbies">Hobbies</a>
         </nav>
 
@@ -37,19 +37,20 @@
         <div class="container">
             <section class="hero">
 
+                <!-- eerste fr van grid dus links -->
                 <div class="hero_visual">
                     <!-- hier komt eigen afbeeldinge -->
                 </div>
 
-                <!-- werkt door bundel grid -->
-                <div class="hero_content">
+                <!-- werkt door bundel grid omdat binnen hero parent zit en op rechts want 2e element-->
+                <div>
                     <span class="hero_label">Introduction</span>
                     <h1 class="hero_title">
                         My name is<br>
                         <span class="hero_title--accent">Kaj Zwikker.</span>
                     </h1>
 
-                    <p class="hero_subtitle">Vul ik dan in</p>
+                    <p class="hero_subtitle">Born in 2008 and based in Arnhem, the Netherlands.</p>
 
                     <div class="hero_buttons">
                         <a href="#experience" class="btn btn--primary">My experience →</a>
@@ -57,10 +58,11 @@
                     </div>
 
                     <div class="hero_quote">
-                        [mijn quote komt hier]
+                        "If you are the smartest person in the room, you are in the wrong room."
+                        Always eager to learn from others and connect, don’t hesitate to reach out.
                     </div>
 
-                    <div class="hero__meta">
+                    <div class="hero_meta">
                         <span>MBO 4 Software Developer</span>
                         <span>/</span>
                         <span>Nijmegen Heyendaal technovium</span>
@@ -70,9 +72,101 @@
         </div>
     </div>
 
-    <div class="page">
+    <div class="page" id="skills">
+        <div class="container">
+            <section class="skills">
+                <span class="hero_label">Programming languages & tools</span>
+                <h1 class="skills_title">Programming languages.</h1>
+                <p class="hero_subtitle">A preview of the languages and tools I use to build my own skills.</p>
+
+                <div class="skills_grid">
+                    <div class="skill_card">
+                        <div class="skill_card_top">
+                            <span class="skill_icon">&lt;&gt;</span>
+                        </div>
+                        <h3 class="skill_name">HTML</h3>
+                        <p class="skill_desc">Structure & semantics</p>
+                    </div>
+
+                    <div class="skill_card">
+                        <div class="skill_card_top">
+                            <span class="skill_icon">{ }</span>
+                        </div>
+                        <h3 class="skill_name">CSS</h3>
+                        <p class="skill_desc">Styling & responsive layouts</p>
+                    </div>
+
+                    <div class="skill_card">
+                        <div class="skill_card_top">
+                            <span class="skill_icon">JS</span>
+                        </div>
+                        <h3 class="skill_name">JavaScript</h3>
+                        <p class="skill_desc">Interactivity & functionality</p>
+                    </div>
+
+                    <div class="skill_card">
+                        <div class="skill_card_top">
+                            <span class="skill_icon">JDK</span>
+                        </div>
+                        <h3 class="skill_name">Java</h3>
+                        <p class="skill_desc">Logic & scripting</p>
+                    </div>
+                </div>
+
+                <div class="skills_tags">
+                    <span class="tag">Git & GitHub</span>
+                    <span class="tag">Figma</span>
+                    <span class="tag">Visual Studio Code</span>
+                    <span class="tag">Eclipse</span>
+                </div>
+            </section>
+        </div>
+    </div>
 
 
+    <div class="page" id="experience">
+        <div class="container">
+            <section class="experience">
+
+                <div class="experience_top">
+                    <div>
+                        <h1 class="skills_title">Learning by doing.</h1>
+                        <p class="hero_subtitle">My experiences.</p>
+                    </div>
+                </div>
+
+                <div class="timeline">
+
+                    <div class="timeline_item">
+                        <span class="timeline_date">2026 – ± 2030</span>
+                        <span class="timeline_dot"></span>
+                        <div class="timeline_content">
+                            <h3 class="timeline_role">MBO Software Developer</h3>
+                            <span class="timeline_company">ROC Nijmegen</span>
+                            <p class="timeline_desc">Year 1</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline_item">
+                        <span class="timeline_date">2024 – <i class="fa-solid fa-infinity fa-bounce"></i></span>
+                        <span class="timeline_dot"></span>
+                        <div class="timeline_content">
+                            <h3 class="timeline_role">Learning from home</h3>
+                            <span class="timeline_company">Friends, courses/forums and tutorials</span>
+                            <p class="timeline_desc">"Passionate about IT, cybersecurity and programming, actively
+                                learning in my free time through tutorials, forums and Friends. Mostly interested in JS,
+                                Python, C++ and Web3 development" </p>
+                        </div>
+                    </div>
+
+                </div>
+
+                <p class="experience_note">
+                    This section is updated over time as I gain more experience.
+                </p>
+
+            </section>
+        </div>
     </div>
 
 
